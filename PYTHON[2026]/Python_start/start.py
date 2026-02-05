@@ -1,0 +1,1 @@
+print("i am satarting python again 2nd febraury 2026 i have complete 2 ya 3 days")
